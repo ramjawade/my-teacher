@@ -22,4 +22,4 @@ body:
     id: version
     attributes:
       label: Plugin version
-      placeholder: 0.2.1
+      placeholder: 1.0.0
