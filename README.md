@@ -1,6 +1,6 @@
 ![My Teacher: learn any topic, one short lesson at a time. A plugin for Claude.](assets/banner.png)
 
-[![Version 0.2.1](https://img.shields.io/badge/version-0.2.1-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
+[![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
 
 **My Teacher** is a Claude plugin that teaches you any topic, from "I want to learn this" to being able to use it. It finds your level, plans short lessons, practises each idea with you, and brings ideas back later to check that you still know them.
 

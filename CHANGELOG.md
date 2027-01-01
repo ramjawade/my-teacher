@@ -2,6 +2,10 @@
 
 This file lists the changes in each version. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.0.0] - 2027-01-01
+
+First stable version. Nothing changes in the lessons since 0.2.1.
+
 ## [0.2.1] - 2027-01-01
 
 ### Added
