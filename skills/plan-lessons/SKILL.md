@@ -8,11 +8,11 @@ argument-hint: "[topic]"
 
 Split the topic into lessons that each teach one idea, in an order where nothing depends on a later lesson.
 
-**The learner's rules come first.** Read them before you start (`learning/rules.md`, or the document the learner chose) and follow them where they differ from this skill. If the learner asks for a different format, pace or style, make the change, then use `adapt-to-me` to suggest a rule.
+**Follow the learner's requests.** If the learner has asked for a format, pace or style in this conversation, use it where it differs from this skill. For a new request, see `adapt-to-me`.
 
 ## Steps
 
-1. Read the topic brief in the learning record. If there is none, get the goal and starting level first (`define-topic`), in one short exchange.
+1. Use the topic brief. If there is none, get the goal and starting level first (`define-topic`), in one short exchange.
 2. **List the ideas** the learner needs for the "Done when" line. Drop any idea that line doesn't need.
 3. **Order by dependency.** For each idea, ask "what must they know first?" When two ideas are independent, put the one that is useful sooner first.
 4. **Cut to size.** One lesson is one main idea and fits one session. If its name needs "and", consider splitting it.
@@ -38,4 +38,4 @@ Split the topic into lessons that each teach one idea, in an order where nothing
 - Give a rough number of sessions, and say that it is an estimate.
 - If the learner can already pass a checkpoint, mark that lesson "skipped" and include it in the chapter recap. Passing a checkpoint once doesn't make it solid.
 
-Save the list to the learning record, then ask which to do: start lesson 1, or see the mental map first (`mental-map`).
+If the learner keeps a progress file, update it. Then ask which to do: start lesson 1, or see the mental map first (`mental-map`).

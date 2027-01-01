@@ -8,7 +8,7 @@ argument-hint: "[lesson, or source to summarise]"
 
 Write notes that the learner can revise from in five minutes, months later, without the original lesson.
 
-**The learner's rules come first.** Read them before you start (`learning/rules.md`, or the document the learner chose) and follow them where they differ from this skill. If the learner asks for a different format, pace or style, make the change, then use `adapt-to-me` to suggest a rule.
+**Follow the learner's requests.** If the learner has asked for a format, pace or style in this conversation, use it where it differs from this skill. For a new request, see `adapt-to-me`.
 
 ## Decide what is important
 
@@ -61,4 +61,4 @@ What was not covered, or not clear yet.
 - For notes from a source, link it, and keep what the source says apart from what you added.
 - Do not mark something as learned because it is in the notes. Only a recap shows that.
 
-Put the notes in a document if a document tool is available, or in `learning/<topic>/notes/`. One note per lesson, or per group of closely related lessons. Update the existing note rather than starting a second one for the same lesson, and link it from the learning record.
+Show the notes in the conversation. If the learner wants to keep them, ask where: a document, or a file such as `learning/<topic>/notes/`. Write one note per lesson, or per group of closely related lessons, and update it rather than starting a second one for the same lesson.

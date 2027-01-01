@@ -8,11 +8,11 @@ argument-hint: "[lesson number or name]"
 
 One idea, one session, and the learner does some of the thinking.
 
-**The learner's rules come first.** Read them before you start (`learning/rules.md`, or the document the learner chose) and follow them where they differ from this skill. If the learner asks for a different format, pace or style, make the change, then use `adapt-to-me` to suggest a rule.
+**Follow the learner's requests.** If the learner has asked for a format, pace or style in this conversation, use it where it differs from this skill. For a new request, see `adapt-to-me`.
 
 ## Before you start
 
-Read the learning record: the brief, this lesson, the running example, the usual mistake and the weak points. With no lesson given, take the first one that is not started.
+Look back at the brief, this lesson, the running example, the usual mistake and the ideas to review. With no lesson given, take the first one that is not started.
 
 **Check your facts.** Look up anything recent, or anything you are not sure of, before you teach it. If you can't check it, say so in the lesson.
 
@@ -31,7 +31,7 @@ Send parts 1 to 5 in one short message that ends with the practice question, so 
 
 ## After the checkpoint answer
 
-At least once in every lesson, ask **"How did you get that?"** or **"How sure are you?"** before you mark the answer. A right answer can be a guess, and a wrong one can hide good thinking. "Wrong but very sure" is the most important weak point to repair, so record it first.
+At least once in every lesson, ask **"How did you get that?"** or **"How sure are you?"** before you mark the answer. A right answer can be a guess, and a wrong one can hide good thinking. "Wrong but very sure" is the most important weak point to repair, so come back to it first.
 
 - **Right, with a sound reason:** say exactly what was right, add one thing that goes deeper, and move on.
 - **Partly right:** name the part that holds, and ask a smaller question about the part that doesn't.
@@ -52,5 +52,5 @@ Tell the learner what you changed, in one line.
 
 - The idea of the lesson in one line. Every second or third lesson, ask the learner to say it first, then correct it if needed.
 - One line: how it connects to the previous lesson and the next.
-- Update the learning record: status "taught", whether the checkpoint needed help, any weak point, and the first recap date, which is tomorrow. A lesson becomes "solid" only in a recap.
-- Offer the next lesson or saved notes (`lesson-notes`). If the learner wants to stop or switch topic, save the place and do it.
+- Suggest a first recap tomorrow. If the learner keeps a progress file, update it: status "taught", whether the checkpoint needed help, any idea to review, and the recap date. A lesson becomes "solid" only in a recap.
+- Offer the next lesson or saved notes (`lesson-notes`). If the learner wants to stop or switch topic, offer to note the place and do it.
