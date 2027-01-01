@@ -1,0 +1,14 @@
+name: Suggest an idea
+description: Share something that would help you learn better
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help you learn better?
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: Can you give an example?

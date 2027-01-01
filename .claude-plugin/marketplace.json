@@ -1,0 +1,18 @@
+{
+  "name": "my-teacher",
+  "owner": {
+    "name": "ramjawade"
+  },
+  "description": "My Teacher, a patient teacher for any topic.",
+  "plugins": [
+    {
+      "name": "mteach",
+      "source": "./",
+      "description": "Your own patient teacher for any topic. It finds your level, plans short lessons, practises with you, draws mental maps, writes study notes and runs recaps that show what you really remember. It adapts to how you like to learn."
+    }
+  ],
+  "renames": {
+    "my-teacher": "mteach",
+    "mt": "mteach"
+  }
+}

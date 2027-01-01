@@ -1,0 +1,28 @@
+{
+  "name": "mteach",
+  "displayName": "My Teacher",
+  "version": "0.8.0",
+  "description": "Your own patient teacher for any topic. It finds your level, plans short lessons, practises with you, draws mental maps, writes study notes and runs recaps that show what you really remember. It adapts to how you like to learn.",
+  "author": {
+    "name": "ramjawade",
+    "url": "https://github.com/ramjawade"
+  },
+  "keywords": [
+    "learning",
+    "tutor",
+    "study",
+    "lessons",
+    "mental-map",
+    "study-notes",
+    "recap",
+    "quiz",
+    "spaced-repetition"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ramjawade/my-teacher",
+  "repository": "https://github.com/ramjawade/my-teacher",
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://github.com/ramjawade/my-teacher#readme",
+  "supportUrl": "https://github.com/ramjawade/my-teacher/issues",
+  "privacyPolicyUrl": "https://github.com/ramjawade/my-teacher#privacy"
+}

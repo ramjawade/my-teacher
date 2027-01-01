@@ -1,0 +1,25 @@
+name: Report a problem
+description: Something in a lesson, recap or note went wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Say what you asked for and what you got. Leave out anything private.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+  - type: dropdown
+    id: skill
+    attributes:
+      label: Which part was it?
+      options: [Not sure, define-topic, plan-lessons, teach-lesson, mental-map, lesson-notes, recap, adapt-to-me]
+  - type: input
+    id: version
+    attributes:
+      label: Plugin version
+      placeholder: 0.8.0
