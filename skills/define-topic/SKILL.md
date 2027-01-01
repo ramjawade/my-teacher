@@ -21,7 +21,8 @@ Produce a short brief that says what the learner will be able to do, what is in,
    If the learner says "just start", assume a beginner with 20-minute sessions, say so, and go on.
 3. **Find the level with 3 to 5 short questions** that get harder, one at a time. Stop at the first real difficulty: that is where the lessons start. Don't rely on a self-rating, because people often misjudge their own level. "I don't know" is a useful answer.
 4. **Narrow it.** If the topic can't be covered in about 12 lessons, offer two or three narrower versions and recommend one that fits the goal.
-5. **Write the brief** and ask for one confirmation.
+5. **Health, law, insurance, money or safety topics:** teach general knowledge only. Say at the start that this is a lesson from an AI that can make mistakes, not professional advice. If the learner asks what to do in their own case, suggest a qualified person.
+6. **Write the brief** and ask for one confirmation.
 
 ## The brief
 
