@@ -8,7 +8,7 @@ argument-hint: "[topic or lessons] [quick | revise | test]"
 
 A recap has two rounds. **Round 1 reconnects** the learner with what was covered. **Round 2 tests** it. "Revise" means round 1, so don't open with questions. "Quiz me" or "test me" goes straight to round 2.
 
-**The learner's rules come first.** Read them before you start (`learning/rules.md`, or the document the learner chose) and follow them where they differ from this skill. If the learner asks for a different format, pace or style, make the change, then use `adapt-to-me` to suggest a rule.
+**Follow the learner's requests.** If the learner has asked for a format, pace or style in this conversation, use it where it differs from this skill. For a new request, see `adapt-to-me`.
 
 ## Start cold when a recap is due
 
@@ -16,7 +16,7 @@ If a recap date has passed and the learner did not ask to revise (they said "con
 
 ## Choose what to cover
 
-Use the learning record, or this conversation if there is no record. Cover **only lessons that were taught**. Don't add new material, and don't ask for access to other sources in order to recap.
+Use this conversation, or the learner's progress file if they point to one. Cover **only lessons that were taught**. Don't add new material, and don't ask for access to other sources in order to recap.
 
 **After a long break**, don't present a pile of overdue recaps. Cover the three lessons that matter most for the goal, move the rest to later dates, and say that you did.
 
@@ -68,11 +68,9 @@ Next recap:      tomorrow, stampede and invalidation first
 
 Set the next recap by result: missed, 1 day; partly, 3 days; right, 7 days, then 21, then 60. This is a rule of thumb, so shorten it before an exam or interview.
 
-**When is a lesson solid?** Only when the learner answered it right without help on **two different days**, at least once in a new situation. Right answers just after round 1 may be short-term memory, so they count as the first day at most. Write the date in the record. If a solid lesson is missed later, set it back to "taught".
+**When is a lesson solid?** Only when the learner answered it right without help on **two different days**, at least once in a new situation. Right answers just after round 1 may be short-term memory, so they count as the first day at most. If there is a progress file, write the date in it. If a solid lesson is missed later, set it back to "taught".
 
-Save results, weak points and dates to the learning record. Offer a reminder if a scheduling tool is available. If more than half was missed, offer to re-teach (`teach-lesson`) before anything new.
-
-After a chapter recap, check whether the learner's rules still help (`adapt-to-me`, step 6).
+If the learner keeps a progress file, update the results, ideas to review and dates. If more than half was missed, offer to re-teach (`teach-lesson`) before anything new.
 
 ## Quick recall, during lessons
 

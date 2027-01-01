@@ -8,7 +8,7 @@ argument-hint: "[topic or lesson]"
 
 Show the topic as a few connected ideas, so that the learner can place each new thing somewhere.
 
-**The learner's rules come first.** Read them before you start (`learning/rules.md`, or the document the learner chose) and follow them where they differ from this skill. If the learner asks for a different format, pace or style, make the change, then use `adapt-to-me` to suggest a rule.
+**Follow the learner's requests.** If the learner has asked for a format, pace or style in this conversation, use it where it differs from this skill. For a new request, see `adapt-to-me`.
 
 ## Steps
 
@@ -20,11 +20,11 @@ Show the topic as a few connected ideas, so that the learner can place each new 
    - **Side by side:** things get confused (state, context, memory)
 3. Keep it to **nine ideas or fewer**. If there are more, draw one top map and a separate map per branch.
 4. **Label every connection with a verb**: "fills", "expires", "protects". An unlabelled line teaches nothing. If you can't find the verb, the two ideas may not be connected.
-5. Mark each idea from the learning record: ✅ solid, 🔵 taught, ⚪ not started.
+5. Mark each idea from the lessons so far: ✅ solid, 🔵 taught, ⚪ not started.
 
 ## Draw it
 
-Use a diagram or whiteboard tool if you have one, otherwise Mermaid if it will render, otherwise an indented text map.
+Use Mermaid if it will render, otherwise an indented text map. If the learner asks for a particular drawing tool, use that.
 
 ```mermaid
 flowchart LR
@@ -43,6 +43,6 @@ Under the map, write:
 
 ## Make it stick
 
-**After each chapter, the learner builds the map first.** They name the ideas and links from memory, you draw what they say, and then you fill the gaps in a different colour or marked "added". The gaps are the weak points, so save them to the learning record.
+**After each chapter, the learner builds the map first.** They name the ideas and links from memory, you draw what they say, and then you fill the gaps in a different colour or marked "added". The gaps are the ideas to review next.
 
 When new lessons are done, add to the existing map instead of drawing a new one. Keep ideas in the same place so that the picture stays familiar.

@@ -2,6 +2,18 @@
 
 This file lists the changes in each version. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2027-01-01
+
+### Changed
+
+- `adapt-to-me` changes the teaching for the current conversation only. It no longer saves rules about how you like to learn.
+- The learning record is now an optional progress file. It holds course progress only, and Claude opens it only when you ask to continue.
+- `mental-map` and `recap` no longer look for drawing or scheduling tools by themselves.
+
+### Added
+
+- Three example prompts and a troubleshooting section in the README.
+
 ## [0.1.0] - 2027-01-01
 
 First release.

@@ -1,6 +1,6 @@
 ![My Teacher: learn any topic, one short lesson at a time. A plugin for Claude.](assets/banner.png)
 
-[![Version 0.1.0](https://img.shields.io/badge/version-0.1.0-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
+[![Version 0.2.0](https://img.shields.io/badge/version-0.2.0-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
 
 **My Teacher** is a Claude plugin that teaches you any topic, from "I want to learn this" to being able to use it. It finds your level, plans short lessons, practises each idea with you, and brings ideas back later to check that you still know them.
 
@@ -43,9 +43,15 @@ Then it waits for your answer.
 | "Show me the big picture" | `/mteach:mental-map` | A drawing of how the ideas connect and which ones you know well |
 | "Make study notes" | `/mteach:lesson-notes` | Only the important points, with a memory sheet |
 | "Revise me" or "Test me" | `/mteach:recap` | A review first, then a test that finds and repairs the gaps |
-| "Use more diagrams" | `/mteach:adapt-to-me` | Rules about how you like to learn, which the other skills follow |
+| "Use more diagrams" | `/mteach:adapt-to-me` | Lessons that change to suit you, for the rest of that conversation |
 
 You can add your topic after a command, for example `/mteach:define-topic system design`. The `/mteach:` part is needed, because it tells Claude which plugin to use.
+
+## Three prompts to try
+
+1. **"I want to learn system design. I build web apps and have 20 minutes a day."** You get a goal, a few questions to find your level, and a lesson plan.
+2. **"Next lesson."** You get one idea with a picture, a worked example, and a question to answer.
+3. **"Revise me on the last three lessons, then test me."** You get a short review, then one question at a time.
 
 ## How it teaches
 
@@ -66,22 +72,25 @@ flowchart LR
 
 ## Privacy
 
-My Teacher contains only written instructions. It runs no programs of its own, connects to no outside service, and sends nothing to its author.
+My Teacher contains only written instructions. It runs no programs of its own, connects to no outside service, and sends nothing to its author. Its author collects and keeps no data.
 
-To continue where you stopped, My Teacher can keep two things:
+Lessons work without saving anything. If you want to continue another day, or keep your study notes, Claude can write them to a file or document that you choose:
 
-- **A learning record:** your goal, lessons, results and weak points.
-- **Your learning rules:** how you like to be taught, such as "use more diagrams". They apply only to lessons with this plugin.
+- **A progress file:** your goal, the lesson list, results, ideas to review and recap dates.
+- **Study notes:** the important points of a lesson.
 
-Claude asks before it saves them. They go in a `learning/` folder or a document you choose, where you can read, change or delete them at any time. They stay until you delete them. My Teacher doesn't use Claude's memory or your past chats, and doesn't copy your conversation. If you say no, Claude shows you the record so you can keep it yourself.
+Claude writes them only after you say yes, and opens your progress file only when you ask to continue. You can read, change or delete them at any time, and they stay until you delete them.
+
+My Teacher doesn't use Claude's memory or your past chats, doesn't copy your conversation, and doesn't build a profile of you. Changes to the teaching style last for the current conversation only.
 
 Claude may use its own web search to check facts for a lesson.
 
-## Good to know
+## Troubleshooting
 
 - Claude can make mistakes. For medical, legal, financial or safety topics, check what you learn with a trusted source.
 - **A command isn't found?** Type it with `/mteach:` at the start, and check that the plugin is turned on.
-- **It forgot where you stopped?** Open the same folder or document as last time, or paste your saved record.
+- **It doesn't know where you stopped?** Point Claude to your progress file, or paste it.
+- **The style is different from last time?** Style changes last for one conversation. Say again what you like.
 
 ## Help and contributing
 
