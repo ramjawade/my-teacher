@@ -2,6 +2,13 @@
 
 This file lists the changes in each version. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2027-01-01
+
+### Added
+
+- Lessons on health, legal, insurance, money and safety topics say that they are general knowledge from an AI, not professional advice.
+- A private way to report security or privacy problems.
+
 ## [0.2.0] - 2027-01-01
 
 ### Changed

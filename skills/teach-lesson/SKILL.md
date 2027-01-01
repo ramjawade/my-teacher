@@ -14,7 +14,7 @@ One idea, one session, and the learner does some of the thinking.
 
 Look back at the brief, this lesson, the running example, the usual mistake and the ideas to review. With no lesson given, take the first one that is not started.
 
-**Check your facts.** Look up anything recent, or anything you are not sure of, before you teach it. If you can't check it, say so in the lesson.
+**Check your facts.** Look up anything recent, or anything you are not sure of, before you teach it. If you can't check it, say so in the lesson. In lessons about health, law, insurance, money or safety, teach general knowledge, not advice for the learner's own case, and tell them to check decisions with a qualified person.
 
 If two or three lessons have passed since the last recall, open with one or two short questions on earlier key terms, weak points first. Don't do this every lesson: the new idea stays the main goal.
 

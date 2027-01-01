@@ -1,6 +1,6 @@
 ![My Teacher: learn any topic, one short lesson at a time. A plugin for Claude.](assets/banner.png)
 
-[![Version 0.2.0](https://img.shields.io/badge/version-0.2.0-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
+[![Version 0.2.1](https://img.shields.io/badge/version-0.2.1-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
 
 **My Teacher** is a Claude plugin that teaches you any topic, from "I want to learn this" to being able to use it. It finds your level, plans short lessons, practises each idea with you, and brings ideas back later to check that you still know them.
 
@@ -85,16 +85,19 @@ My Teacher doesn't use Claude's memory or your past chats, doesn't copy your con
 
 Claude may use its own web search to check facts for a lesson.
 
+## Health, legal and money topics
+
+Lessons come from Claude, an AI that can make mistakes. For health, legal, insurance, financial or safety topics, My Teacher gives general knowledge only, not professional advice. Check any decision with a qualified person.
+
 ## Troubleshooting
 
-- Claude can make mistakes. For medical, legal, financial or safety topics, check what you learn with a trusted source.
 - **A command isn't found?** Type it with `/mteach:` at the start, and check that the plugin is turned on.
 - **It doesn't know where you stopped?** Point Claude to your progress file, or paste it.
 - **The style is different from last time?** Style changes last for one conversation. Say again what you like.
 
 ## Help and contributing
 
-Found a problem or have an idea? [Open an issue](https://github.com/ramjawade/my-teacher/issues). To change the plugin yourself, read [CONTRIBUTING.md](CONTRIBUTING.md). Past changes are in [CHANGELOG.md](CHANGELOG.md).
+Found a problem or have an idea? [Open an issue](https://github.com/ramjawade/my-teacher/issues). For a security or privacy problem, [report it privately](https://github.com/ramjawade/my-teacher/security/advisories/new). To change the plugin yourself, read [CONTRIBUTING.md](CONTRIBUTING.md). Past changes are in [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 
