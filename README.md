@@ -1,4 +1,4 @@
-![My Teacher: learn any topic, one short lesson at a time. A plugin for Claude.](assets/banner.png)
+![My Teacher: learn any topic, one short lesson at a time. Four rising steps: Plan, Learn, Practise, Recap. A plugin for Claude.](assets/banner.png)
 
 [![Version 1.0.0](https://img.shields.io/badge/version-1.0.0-152f6e)](CHANGELOG.md) [![MIT license](https://img.shields.io/badge/license-MIT-152f6e)](LICENSE) ![7 skills](https://img.shields.io/badge/skills-7-ffc440)
 
